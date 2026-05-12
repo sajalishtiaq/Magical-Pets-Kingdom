@@ -6,7 +6,7 @@ A colorful and engaging **pet battle game** built using SFML in C++. Collect, tr
 
 - **Mythical Pets**: Dragon, Phoenix, Unicorn, Griffin
 - **Real-time Battles** with health, attack, defense, and speed mechanics
-- **Training System** with mini-game (click the ball)
+- **Training System** with a mini-game (click the ball)
 - **Shop System**: Buy Healing Potions, Mana Potions, Buff Items & Shields
 - **Inventory Management**
 - **Pet Adoption & Collection**
