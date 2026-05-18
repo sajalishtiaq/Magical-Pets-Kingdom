@@ -15,9 +15,9 @@ A colorful and engaging **pet battle game** built using SFML in C++. Collect, tr
 
 ## Controls
 
-- Mouse Click — Select buttons / Interact
-- Arrow Keys / Mouse Wheel — Scroll menus
-- `ESC` — Go back
+- Mouse Click: Select buttons / Interact
+- Arrow Keys / Mouse Wheel: Scroll menus
+- `ESC`: Go back
 
 ## How to Build & Run
 
